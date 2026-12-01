@@ -1,0 +1,69 @@
+{
+    "identity": {
+        "name": "Manpreet Singh Sidhu",
+        "barTitle": "MANPREET SINGH SIDHU",
+        "terminalUser": "manpreet",
+        "domain": "manpreet-teach.github.io/portfolio2",
+        "tagline": "premium websites for small businesses.",
+        "github": "manpreet-teach",
+        "storagePrefix": "manpreet"
+    },
+    "about": {
+        "bio": "Web developer specializing in creating premium, high-converting websites for small businesses. I combine clean code with modern design to help your brand stand out.",
+        "extra": "Punjab, India · Web Developer"
+    },
+    "links": [{
+            "label": "Email",
+            "url": "mailto:statuskimgh11@gmail.com"
+        },
+        {
+            "label": "GitHub",
+            "url": "https://github.com/manpreet-teach"
+        },
+        {
+            "label": "Live Projects",
+            "url": "projects.html"
+        }
+    ],
+    "work": [],
+    "projects": [{
+            "name": "BrightNest Cleaning",
+            "tag": "Web · Small Business",
+            "desc": "A clean, eco-friendly home cleaning website with service details and clear quote-request calls to action.",
+            "url": "https://manpreet-teach.github.io/BrightNest/",
+            "stack": ["HTML", "CSS", "JavaScript"]
+        },
+        {
+            "name": "For My Pihu",
+            "tag": "Personalized · Romantic",
+            "desc": "A playful, personalized romantic website with a warm pink theme and an interactive multi-page experience.",
+            "url": "https://manpreet-teach.github.io/pihu-birthday/",
+            "stack": ["HTML", "CSS", "JavaScript"]
+        },
+        {
+            "name": "Cybercitizen Helpline",
+            "tag": "Portal · Cybercrime",
+            "desc": "A cybercrime support portal concept featuring complaint services, a cyber cell, security tools, and case tracking.",
+            "url": "https://manpreet-teach.github.io/cyber-citizen-helpline/",
+            "stack": ["HTML", "CSS", "JavaScript"]
+        },
+        {
+            "name": "Priyeshi Tech",
+            "tag": "IT Learning · Education",
+            "desc": "An IT learning website concept for tutorials in programming, data structures, PC assembly, and computer networks.",
+            "url": "https://manpreet-teach.github.io/Pihu-tech/",
+            "stack": ["HTML", "CSS", "JavaScript"]
+        }
+    ],
+    "talks": [],
+    "wallRepos": [],
+    "siteStack": [{
+            "name": "Vanilla JS",
+            "via": "zero-build frontend"
+        },
+        {
+            "name": "Canvas 2D",
+            "via": "intro + contribution ink"
+        }
+    ]
+}

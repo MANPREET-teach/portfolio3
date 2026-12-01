@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>manpreet-teach.github.io/portfolio2</title>
+    <meta name="description" content="manpreet-teach.github.io/portfolio2 — a quiet wall of code. premium websites for small businesses.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/intros/shared/frame.css">
+    <link rel="stylesheet" href="glimpse.css">
+
+    <style>
+        /* Photo Animation ke liye chhota container */
+        
+        #profile-animation {
+            position: fixed;
+            right: 40px;
+            bottom: 80px;
+            width: 220px;
+            /* Chhota size */
+            height: 320px;
+            z-index: 99;
+            display: none;
+            pointer-events: none;
+            border-radius: 12px;
+            border: 1px solid rgba(0, 210, 255, 0.4);
+            background: #000;
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.2);
+            overflow: hidden;
+        }
+        
+        #profile-animation video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.85;
+        }
+        /* Scan Text Overlay */
+        
+        .scan-text {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            color: #00d2ff;
+            font-family: 'Plex Mono', monospace;
+            font-size: 9px;
+            letter-spacing: 0.5px;
+            text-shadow: 0 0 5px #00d2ff;
+            pointer-events: none;
+        }
+        /* Sirf badi screen (Desktop) par dikhega */
+        
+        @media (min-width: 1024px) {
+            #profile-animation {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="stage">
+        <header class="frame-top">
+            <a class="brand" href="/"><svg viewBox="0 0 88 80" aria-hidden="true"><path d="M8 16L36 40L8 64L18 74L54 40L18 6Z"/><path d="M52 62H84V74H52Z"/></svg><span>manpreet-teach.github.io/portfolio2</span></a>
+            <nav class="switch is-solo" aria-label="Elsewhere">
+                <a href="https://github.com/manpreet-teach" rel="me">github</a>
+            </nav>
+        </header>
+
+        <h1 class="sr-only">manpreet-teach.github.io/portfolio2 — premium websites for small businesses.</h1>
+
+        <canvas class="wall" aria-hidden="true"></canvas>
+
+        <!-- Right Side Animation -->
+        <div id="profile-animation">
+            <video autoplay loop muted playsinline>
+                <source src="face.webm" type="video/webm">
+                <source src="face.mp4" type="video/mp4">
+            </video>
+            <div class="scan-text">
+                > SCAN: ACTIVE<br> > USER: MANPREET
+            </div>
+        </div>
+
+        <div class="glass kb-glass" aria-hidden="true"></div>
+        <canvas class="machine" aria-hidden="true"></canvas>
+        <canvas class="tile" aria-hidden="true"></canvas>
+        <p class="status" aria-hidden="true"><span class="mode">NORMAL</span><span class="path"></span><span class="pos"></span></p>
+        <p class="cmdline" aria-hidden="true"><span class="cmd"></span><span class="showcmd"></span></p>
+        <p class="status pane-status" aria-hidden="true"><span class="mode">NORMAL</span><span class="path"></span><span class="pos"></span></p>
+        <p class="cmdline pane-cmd" aria-hidden="true"><span class="cmd"></span><span class="showcmd"></span></p>
+
+        <a class="enter" href="/site/" aria-label="Enter">enter ↩</a>
+        <button class="theme-key" type="button" aria-label="Change theme"><span class="command-glyph" aria-hidden="true"></span>:theme</button>
+        <p class="note" aria-hidden="true">// premium websites for small businesses.</p>
+        <nav class="sources sr-only" aria-label="Code shown on this page"></nav>
+    </main>
+    <script type="module" src="glimpse.js"></script>
+</body>
+
+</html>
